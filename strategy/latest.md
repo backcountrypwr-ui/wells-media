@@ -1,67 +1,68 @@
-# Weekly strategy, week of Dec 7, 2026
+# Weekly strategy, week of Dec 14, 2026
 
-Written Dec 6. Instagram dropped off vidIQ this week, so the private numbers (swipe-away, shares, watch %) stop at the Nov 29 snapshot. This week's numbers are public counts from the profile, which run higher than the private ones (the Nov 28 holiday reel shows 2,000 public plays against 197 in insights), so compare them only with each other. Niche scan: top-performing reels posted Nov 29–Dec 6.
+Written Dec 13. Instagram is still disconnected from vidIQ (second week), so the private numbers (swipe-away, shares, watch %) stop at the Nov 29 snapshot. This week's numbers are public counts from the profile, which run higher than private ones, so compare them only with each other. Niche scan: top-performing reels posted Dec 6–13.
 
-Big week: the follow-up went up as "Part 2 of this crashed maverick R with stuck CV axles!!" and hit like the question did. Finish the story Monday.
+Part 3 of the Maverick didn't go up; it leads again. Eight reels went up Dec 9–11, including the same clip three times.
 
 ## Editing rules this week
-1. **Number the story and pay it off.** Part 2 (Dec 4, 61 sec) has 196.4K public plays and 149 comments in about two days. The question reel it follows shows 205.4K and 204 comments.
-2. **Give people something to answer.** "Let's play a game of guess the noise" (Dec 3, 17 sec) got 5.8K public plays and 10 comments; the holiday clip got 2.0K and 1.
-3. **Open on the problem.** On Nov 29, reels where under 22% swiped away had a median of 4,420 plays; over 40%, 621.
-4. **40–60 sec by default.** Over 60 sec had a median of 709 on Nov 29. Part 2 (61 sec) worked because people were waiting for the answer; go long only for a payoff people asked for.
-5. **No greeting clips.** The 4 seasonal reels had a median of 388 on Nov 29.
-6. **Shop sound on the payoff.**
+1. **Finish the series, one milestone per part.** Part 2 is at 221.6K public plays and 164 comments (196.4K and 149 a week ago). Keep the same title on every part, with "Part 3" on the cover, and open with last part's result in one second.
+2. **One version of each clip, one reel a day.** The Washington clip went up 3 times on Dec 9 (2, 500, 613 plays). The three Disco snow reels posted the same day got 5.3K, 2.3K and 1.6K.
+3. **Lead with the problem and ask.** "This is why you're sliding around in the winter" got 5.3K and 11 comments; the light-bar harness problem got 6 comments in two days.
+4. **Open on the problem.** On Nov 29, reels where under 22% swiped away had a median of 4,420 plays; over 40%, 621.
+5. **40–60 sec by default.** Longer only when people are waiting for the payoff.
 
-## What's working (ours)
-- **"Part 2… crashed maverick R with stuck CV axles!!"** (Dec 4, 61 sec): 196.4K public plays, 3.8K likes, 149 comments.
-- **"How would you remove this??"** (Nov 13, 52 sec): 205.4K public plays, 204 comments.
-- **"Let's play a game of guess the noise"** (Dec 3, 17 sec): 5.8K public plays, 10 comments.
-- **"Customer states: clutch is slipping"**: 258,413 plays on Nov 29.
-- **Weak**: greeting and seasonal clips, build-progress montages (median 588 on Nov 29).
+## What's working (ours, public counts)
+- **"Part 2… crashed maverick R with stuck CV axles!!"** (Dec 4, 61 sec): 221.6K plays, 4.2K likes, 164 comments.
+- **"Let's play a game of guess the noise"** (Dec 3, 17 sec): 6.5K plays, 10 comments.
+- **"This is why you're sliding around in the winter"** (Dec 9, 46 sec): 5.3K plays, 11 comments.
+- **Light bar harness** (Dec 11, 26 sec): 1.4K plays, 6 comments, unsolved, so it has a follow-up.
+- **Weak**: repeated copies (2–613 plays), greeting clips.
 
 ## Borrow from the niche
-Outlier reels posted Nov 29–Dec 6 (views, and how many times above that creator's usual).
+Outlier reels posted Dec 6–13 (views, and how many times above that creator's usual).
 
 | Format | Example to study | Why it works | How we use it |
 |---|---|---|---|
-| **Quote the complaint, then test it** | @coryoncarsofficial (TikTok), 97K (3.6×): "Customer States: 'my temp gauge was ALL the way hot'", then the test | A mystery everyone recognizes, answered on camera | "Owner says: it ran fine when I parked it in March", then your first check. Paraphrase only |
-| **"What ___ you need when you're ___"** | @chuck_hardr, 191K (3.2×): "what size piston you need when you're doing your top end" | Answers the spec DIY riders get stuck on | Plug gap, track tension, clutch springs; end "or I'll come do it" |
-| **Part price + "comment your thoughts"** | @aaronthemechanix, 310K (182×, partly luck): "$600 for a aftermarket Thermostat" | Price outrage gets comments | An OEM ATV or sled part with its price and a cheaper fix |
-| **A tech's take on a new model** | @dryclutchmoto, 52K (14×): "I think Can-Am's in trouble" | Brand arguments, tech authority | "What I'll be fixing on the new ___ in 3 years." Name makers, never shops |
-| **Short one-off inside a series** | @the_barn_brothers, 369K (5.2×): "1920 Drag Saw.", 31 sec between long parts | Reaches people outside the series | A 20–30 sec oddball clip between Disco LS swap parts |
+| **Same series title, one milestone per part** | @reesewilll (TikTok), Part 2 83K (208×), Part 5 55K (138×) | Each part pays off; fixed title sends people back | Maverick title on every part; one milestone each |
+| **Music-only wreck-to-running supercut** | @hated253.inc, 338K (139×): truck in a ravine, fast cuts to running | Whole arc in seconds, rewatchable | 20–30 sec Maverick supercut when the series ends |
+| **Failure caught on camera, "what caused this?"** | @sportsmancycle, 108K: "Started it and 3 seconds later it happened" | Rare failure plus an open question (112 comments) | Keep rolling on first starts; post the rare ones |
+| **Trail-side emergency fix** | @themxfactory, 344K (8.5×): "LEAKY FORK SEAL HACK" with a business card | Everyday fix that saves a ride; saved and shared | Get-home fixes from your kit: CV boot wrap, flooded sled |
+| **"Get a ___ they say"** | @julianz.garage, 48K (6.1×): "Get a turbo kit they say", then the damage | Rider irony, then the failure | "Just send it they say" on your own machine |
 
-Accounts to watch (refreshed Dec 6): @the_barn_brothers, @sportsmancycle, @chuck_hardr, @3rdbase.nyc, @mxrevival, @oldmanmotors.
+"Sitting X years, will it run" is still the biggest format in the niche (a 13-year truck rescue got 1.1M). Use it on any long-stored sled or quad.
+
+Accounts to watch: @the_barn_brothers, @sportsmancycle (median about 9K; top reels are rare failures with "what caused this?"), @chuck_hardr, @3rdbase.nyc, @mxrevival, @oldmanmotors.
 
 ## This week's videos
-Footage on hand: the rest of the Maverick job, if it was kept. Nothing new in Drive; the 5 raw clips from Oct 5 are still in `1 - Raw footage`.
+Footage on hand: the rest of the Maverick job and the light-bar job, if kept. Nothing new in Drive.
 
-### Mon Dec 7: IG reel, Maverick Part 3: does it drive?
-- First second: the machine about to move. Cover card: "PART 3"; text: "Does it drive?"
-- Length: 40–60 sec. Recap shot of the stuck axles (0–3s) → final assembly (3–30s) → first drive (30–50s) → "What should I fix next?"
-- Audio: shop sound, engine and drive sound at the end. No music over the payoff.
-- Caption: "Part 3: does it drive? 👀 #powersports #mechanic #canam #maverick #utv"
+### Mon Dec 14: IG reel, Maverick Part 3: does it drive?
+- First second: last part's result (the axles out), then the machine about to move. Cover: same series title, "PART 3".
+- Length: 40–60 sec. Recap (0–2s) → final assembly (2–30s) → first drive (30–50s) → "What should I fix next?"
+- Audio: shop sound, engine and drive at the end.
+- Caption: "Part 3 of this crashed maverick R: does it drive? 👀 #powersports #mechanic #canam #maverick #utv"
 - No plates, VINs or customer details.
 
-### Tue Dec 8: YouTube Short, the stuck-axle reel
+### Tue Dec 15: YouTube Short, the stuck-axle reel
 - Upload the Nov 13 reel as posted (52 sec). Title: "How would you remove this?? #shorts #atv #mechanic"
 
-### Wed Dec 9: IG reel, Guess the noise #2
-- First second: the machine making the noise, the cause hidden. Text: "Guess the noise 👂"
-- Length: 15–20 sec. Noise (0–8s) → hold for guesses (8–12s) → no reveal; answer in a pinned comment the next day.
-- Caption: "Guess the noise 👇 Answer tomorrow #powersports #mechanic #atv #snowmobile"
+### Wed Dec 16: IG reel, Light bar: found it
+- First second: the bad spot in the harness, in your hand. Text: "Found it"
+- Length: 30–45 sec. Recap of the problem (0–3s) → how you traced it (3–25s) → the fix and the bar working (25–40s).
+- Caption: "Found the light bar problem 🔦 Did you guess it? #powersports #mechanic #utv #wiring #diagnosis"
 
-### Thu Dec 10: YouTube Short, Maverick Part 2
+### Thu Dec 17: YouTube Short, Maverick Part 2
 - Upload the Dec 4 reel as posted (61 sec). Title: "Crashed Maverick R with stuck CV axles, Part 2 #shorts #canam #utv"
 
-### Fri Dec 11: IG trial reel, "Owner says: it ran fine when I parked it"
+### Fri Dec 18: IG trial reel, "What caused this?"
 - New footage only, one version.
-- First second: text card with the paraphrased complaint over the machine.
-- Length: 30–45 sec. Complaint (0–3s) → your first test (3–20s) → what you found (20–40s).
-- Caption: "\"It ran fine when I parked it\" 🤔 What would you check first? #powersports #mechanic #snowmobile #atv #diagnosis"
-- Success test: at least 10 comments at 48 hours (swipe-away can't be checked until Instagram is reconnected).
+- First second: the failure or broken part, raw. Text: "What caused this?"
+- Length: 15–30 sec. Stop before the answer; answer in a pinned comment.
+- Caption: "What caused this? 👇 #powersports #mechanic #atv #snowmobile #diagnosis"
+- Success test: at least 10 comments in 48 hours.
 
 ## What people are saying
-Comment text still isn't connected. Public counts: 204 on the axle question, 149 on Part 2, 10 on guess the noise.
+Comment text still isn't connected. Public counts: 164 on Maverick Part 2, 11 on the winter grip reel, 10 on guess the noise, 6 on the light bar.
 
 ## Don'ts
 - No plates, VINs, customer names or faces on customer machines unless the owner OKs it. Parts on the bench are fine.
@@ -72,5 +73,5 @@ Comment text still isn't connected. Public counts: 204 on the axle question, 149
 - Instagram insights: disconnected from vidIQ. Reconnect at app.vidiq.com.
 - Instagram comment text: Supermetrics needs a paid plan.
 - Facebook: not connected.
-- YouTube: 0 videos.
+- YouTube: vidIQ still shows 0 videos.
 - No new footage in Drive.
